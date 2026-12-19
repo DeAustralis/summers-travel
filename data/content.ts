@@ -1,3 +1,4 @@
+import kefaloniaEdition from "./kefalonia-reviewed.json";
 import reviewedEdition from "./tuscany-reviewed.json";
 import type { Article, Author, Destination, RoadTrip } from "@/types/content";
 import { tuscany } from "./tuscany";
@@ -60,4 +61,19 @@ articles.push({
   readingTime: 8, featured: false, relatedArticleIds: ["ar1"], relatedDestinationIds: [],
   seoTitle: reviewedEdition.draft.title, seoDescription: reviewedEdition.draft.standfirst,
   canonicalUrl: `https://www.summers.travel/articles/${reviewedEdition.slug}`, noindex: false,
+});
+
+// Reviewed Kefalonia feature; keep the separate seven-day itinerary intact.
+articles.push({
+  id: "ar-kefalonia-sights", slug: kefaloniaEdition.slug, title: kefaloniaEdition.draft.title,
+  excerpt: kefaloniaEdition.draft.standfirst, standfirst: kefaloniaEdition.draft.standfirst,
+  content: kefaloniaEdition.draft.sections.flatMap(section => section.paragraphs),
+  heroImage: kefaloniaEdition.images.find(image => image.placement === "hero")!.src,
+  category: "Islands", tags: ["kefalonia", "greek islands", "ionian sea"],
+  destination: "Kefalonia", country: "Greece", region: "Ionian Islands", island: "Kefalonia", author: "",
+  publishedAt: kefaloniaEdition.publishedOn, updatedAt: kefaloniaEdition.publishedOn,
+  readingTime: 3, featured: false, relatedArticleIds: ["ar2","ar3"], relatedDestinationIds: ["d7","d1"],
+  seoTitle: "What to see in Kefalonia: Myrtos, Melissani and Mount Ainos",
+  seoDescription: "A first-visit guide to Myrtos Beach, Assos harbour, Melissani Cave and the fir forest on Mount Ainos, with four credited location photographs.",
+  canonicalUrl: `https://www.summers.travel/articles/${kefaloniaEdition.slug}`, noindex: false,
 });

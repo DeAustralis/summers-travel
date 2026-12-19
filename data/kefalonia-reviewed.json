@@ -1,0 +1,118 @@
+{
+  "slug": "what-to-see-in-kefalonia",
+  "kicker": "Greek Islands / Kefalonia",
+  "reviewedOn": "2026-12-20",
+  "publishedOn": "2026-12-20",
+  "publishedLabel": "Published 20 December 2026",
+  "status": "Published",
+  "draft": {
+    "title": "What to see in Kefalonia: beaches, caves and mountain walks",
+    "standfirst": "Start with the white shore at Myrtos, then make time for a harbour village, an underground lake and the fir forest on Mount Ainos. There’s no need to squeeze the island into one day.",
+    "sections": [
+      {
+        "heading": "Beaches and a harbour village",
+        "paragraphs": [
+          "From above Myrtos, pale pebbles trace the bottom of a steep sweep of cliffs. Stop for the view before deciding whether you want a beach afternoon. On the east coast, Antisamos offers a different setting, with trees rising behind the shore. There is no prize for seeing both in a morning.",
+          "For a change of pace, go to Assos. The buildings cluster beside the harbour at the neck of a wooded peninsula, with the old fortress above. Stay by the water for a while rather than treating the village as a photo stop between beaches."
+        ],
+        "sourceIds": [
+          "S01"
+        ]
+      },
+      {
+        "heading": "Below the limestone",
+        "paragraphs": [
+          "At Melissani near Karavomilos, daylight reaches the water through an opening in the cave roof. Drogarati is a different stop, known for its stalactites. If you want to see both, give them a separate outing and check access and opening arrangements before you go.",
+          "The landscape is part of the Kefalonia-Ithaca UNESCO Global Geopark. The caves are a way into the geology, not just a break from the coast: UNESCO describes an underground system connecting the sinkholes near Argostoli with brackish springs near Karavomilos."
+        ],
+        "sourceIds": [
+          "S01",
+          "S02"
+        ]
+      },
+      {
+        "heading": "Into the fir forest",
+        "paragraphs": [
+          "Mount Ainos changes the feel of the island. The slopes carry native Kefalonian fir, and the summit reaches 1,628 metres. The forest is worth an outing even if you aren’t aiming for the top.",
+          "Choose a route for the conditions and the time you have. Check local access and weather, and keep a mountain outing separate from a full beach day so there’s room to linger."
+        ],
+        "sourceIds": [
+          "S01",
+          "S02"
+        ]
+      }
+    ]
+  },
+  "images": [
+    {
+      "src": "/images/kefalonia/myrtos-photo.jpg",
+      "width": 3872,
+      "height": 2592,
+      "alt": "White pebble beach curving below steep cliffs beside blue water",
+      "caption": "Myrtos Beach, Kefalonia.",
+      "credit": "Matt Sims",
+      "source": "https://commons.wikimedia.org/wiki/File:Myrtos_Beach,_Kefalonia.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Original photograph, uncropped",
+      "placement": "hero",
+      "sha256": "92d0d9046a22b3c7c618000647e2ff5d29ca0fe426da1037cd51163e543cd882"
+    },
+    {
+      "src": "/images/kefalonia/assos-photo.jpg",
+      "width": 3820,
+      "height": 2557,
+      "alt": "Assos waterfront with the wooded peninsula beyond",
+      "caption": "Assos harbour and its wooded peninsula.",
+      "credit": "Berit",
+      "source": "https://commons.wikimedia.org/wiki/File:The_clear_water,_Kefalonia_(8126877692).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Original photograph, uncropped",
+      "placement": "Beaches and a harbour village",
+      "sha256": "3d62cdf132ad6a21bb71c8fe572b0a85ac03636aeda10a3bf9839769aafebfa8"
+    },
+    {
+      "src": "/images/kefalonia/melissani-photo.jpg",
+      "width": 1800,
+      "height": 1200,
+      "alt": "Blue water beneath the limestone opening at Melissani Cave",
+      "caption": "Daylight reaches the underground lake at Melissani Cave.",
+      "credit": "Dan Taylor",
+      "source": "https://commons.wikimedia.org/wiki/File:Melissani_Cave,_Kefalonia_10-2003.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Original photograph, uncropped",
+      "placement": "Below the limestone",
+      "sha256": "db7ea92dc58126b743a371d0d92ed936b8d0e28c3b55d6091722ef5c94352847"
+    },
+    {
+      "src": "/images/kefalonia/ainos-photo.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Native fir trees on Mount Ainos, Kefalonia",
+      "caption": "Fir forest on Mount Ainos.",
+      "credit": "ChristosV",
+      "source": "https://commons.wikimedia.org/wiki/File:Ainos-forest.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Original photograph, uncropped",
+      "placement": "Into the fir forest",
+      "sha256": "7eefc4676c8850ab8732a92ad5a550803d050a700205d6f83b89b7dcbe482ec3"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Kefalonia: Region of the Ionian Islands",
+      "url": "https://ionianislands.gr/en/islands/kefalonia",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": "S02",
+      "title": "Kefalonia-Ithaca UNESCO Global Geopark",
+      "url": "https://www.unesco.org/en/iggp/kefalonia-ithaca-unesco-global-geopark",
+      "accessedAt": "2026-12-20"
+    }
+  ]
+}

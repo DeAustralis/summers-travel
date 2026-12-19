@@ -9,6 +9,8 @@ type Photo = {
 };
 type Edition = {
   reviewedOn: string;
+  kicker?: string;
+  publishedLabel?: string;
   draft: { title: string; standfirst: string; sections: { heading: string; paragraphs: string[]; sourceIds: string[] }[] };
   sources: { id: string; title: string; url: string; accessedAt: string }[];
   images: Photo[];
@@ -33,10 +35,10 @@ export function ReviewedArticle({ edition }: { edition: Edition }) {
   return (
     <article className={styles.story} aria-labelledby="review-title">
       <header className={styles.heading}>
-        <p className={styles.kicker}>Tuscany / A seven-day framework</p>
+        <p className={styles.kicker}>{edition.kicker ?? "Tuscany / A seven-day framework"}</p>
         <h1 id="review-title">{draft.title}</h1>
         <p className={styles.standfirst} data-reviewed-standfirst>{draft.standfirst}</p>
-        <p className={styles.edition}>Published 20 October 2026</p>
+        <p className={styles.edition}>{edition.publishedLabel ?? "Published 20 October 2026"}</p>
       </header>
       {hero ? <Photograph photo={hero} hero /> : null}
       <div className={styles.reading}>
