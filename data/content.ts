@@ -68,12 +68,13 @@ articles.push({
   id: "ar-kefalonia-sights", slug: kefaloniaEdition.slug, title: kefaloniaEdition.draft.title,
   excerpt: kefaloniaEdition.draft.standfirst, standfirst: kefaloniaEdition.draft.standfirst,
   content: kefaloniaEdition.draft.sections.flatMap(section => section.paragraphs),
-  heroImage: kefaloniaEdition.images.find(image => image.placement === "hero")!.src,
+  // Keep the documentary image in cards and share previews, which have no illustration label.
+  heroImage: "/images/kefalonia/myrtos-photo.jpg",
   category: "Islands", tags: ["kefalonia", "greek islands", "ionian sea"],
   destination: "Kefalonia", country: "Greece", region: "Ionian Islands", island: "Kefalonia", author: "",
   publishedAt: kefaloniaEdition.publishedOn, updatedAt: kefaloniaEdition.publishedOn,
   readingTime: 3, featured: false, relatedArticleIds: ["ar2","ar3"], relatedDestinationIds: ["d7","d1"],
   seoTitle: "What to see in Kefalonia: Myrtos, Melissani and Mount Ainos",
-  seoDescription: "A first-visit guide to Myrtos Beach, Assos harbour, Melissani Cave and the fir forest on Mount Ainos, with four credited location photographs.",
+  seoDescription: "A first-visit guide to Myrtos Beach, Assos harbour, Melissani Cave and the fir forest on Mount Ainos, with three labelled AI illustrations and one credited photograph.",
   canonicalUrl: `https://www.summers.travel/articles/${kefaloniaEdition.slug}`, noindex: false,
 });

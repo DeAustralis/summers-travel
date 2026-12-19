@@ -2,10 +2,9 @@ import Image from "next/image";
 import { ArticleSources } from "./ArticleSources";
 import styles from "./ReviewedArticle.module.css";
 
-type Photo = {
-  src: string; width: number; height: number; alt: string; caption: string;
-  credit: string; source: string; license: string; licenseUrl: string;
-  changes: string; placement: string;
+type Artwork = {
+  src: string; width: number; height: number; alt: string; caption: string; placement: string;
+  kind?: string; credit?: string; source?: string; license?: string; licenseUrl?: string; changes?: string;
 };
 type Edition = {
   reviewedOn: string;
@@ -13,9 +12,12 @@ type Edition = {
   publishedLabel?: string;
   draft: { title: string; standfirst: string; sections: { heading: string; paragraphs: string[]; sourceIds: string[] }[] };
   sources: { id: string; title: string; url: string; accessedAt: string }[];
-  images: Photo[];
+  images: Artwork[];
 };
-function Photograph({ photo, hero = false }: { photo: Photo; hero?: boolean }) {
+function ArticleFigure({ photo, hero = false }: { photo: Artwork; hero?: boolean }) {
+  const isIllustration = photo.kind === "ai-illustration";
+  if (!isIllustration && !(photo.credit && photo.source && photo.license && photo.licenseUrl && photo.changes))
+    throw new Error("Reviewed article photo requires full attribution");
   return (
     <figure className={hero ? styles.hero : styles.photo}>
       <Image src={photo.src} width={photo.width} height={photo.height} alt={photo.alt}
@@ -23,7 +25,9 @@ function Photograph({ photo, hero = false }: { photo: Photo; hero?: boolean }) {
         preload={hero} />
       <figcaption>
         <span>{photo.caption}</span>
-        <span>Photo: <a href={photo.source}>{photo.credit}</a> · <a href={photo.licenseUrl}>{photo.license}</a> · {photo.changes}.</span>
+        {isIllustration ? null : (
+          <span>Photo: <a href={photo.source}>{photo.credit}</a> · <a href={photo.licenseUrl}>{photo.license}</a> · {photo.changes}.</span>
+        )}
       </figcaption>
     </figure>
   );
@@ -40,7 +44,7 @@ export function ReviewedArticle({ edition }: { edition: Edition }) {
         <p className={styles.standfirst} data-reviewed-standfirst>{draft.standfirst}</p>
         <p className={styles.edition}>{edition.publishedLabel ?? "Published 20 October 2026"}</p>
       </header>
-      {hero ? <Photograph photo={hero} hero /> : null}
+      {hero ? <ArticleFigure photo={hero} hero /> : null}
       <div className={styles.reading}>
         <nav className={styles.contents} aria-label="Article contents">
           <p>In this story</p>
@@ -61,7 +65,7 @@ export function ReviewedArticle({ edition }: { edition: Edition }) {
                   return source ? <li key={id}><a href={`#source-${id}`}>{source.title}</a></li> : null;
                 })}</ul>
               </div>
-              {images.filter((image) => image.placement === section.heading).map((photo) => <Photograph key={photo.src} photo={photo} />)}
+              {images.filter((image) => image.placement === `section-${index + 1}` || image.placement === section.heading).map((photo) => <ArticleFigure key={photo.src} photo={photo} />)}
             </section>
           ))}
           <ArticleSources sources={sources} />
